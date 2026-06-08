@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+    <div class="container">
+        <div class="weather-app">
+            <header>
+                <h1>🌤️ SkyCast</h1>
+                <p class="search-hint">Search Ethiopian weather for Addis Ababa, Dire Dawa, Mekelle, Bahir Dar, and more.</p>
+                <div class="search-container">
+                    <input list="ethiopia-cities" type="text" id="city-input" placeholder="Addis Ababa, Dire Dawa, Mekelle...">
+                    <datalist id="ethiopia-cities">
+                        <option value="Addis Ababa"></option>
+                        <option value="Dire Dawa"></option>
+                        <option value="Mekelle"></option>
+                        <option value="Bahir Dar"></option>
+                        <option value="Gondar"></option>
+                        <option value="Hawassa"></option>
+                        <option value="Jimma"></option>
+                    </datalist>
+                    <button id="search-btn">🔍</button>
+                </div>
+                <div class="city-buttons">
+                    <button type="button" class="city-button" data-city="Addis Ababa">Addis Ababa</button>
+                    <button type="button" class="city-button" data-city="Dire Dawa">Dire Dawa</button>
+                    <button type="button" class="city-button" data-city="Mekelle">Mekelle</button>
+                    <button type="button" class="city-button" data-city="Bahir Dar">Bahir Dar</button>
+                </div>
+            </header>
+            <div class="weather-display">
+                <div class="current-weather">
+                    <div class="location">
+                        <h2 id="city-name">Addis Ababa</h2>
+                        <p id="date">Loading date...</p>
+                    </div>
+                    
+                    <div class="weather-info">
+                        <div class="temperature">
+                            <span id="temp">--</span>°C
+                        </div>
+                        <div class="weather-icon">
+                            <img id="weather-icon" src="" alt="Weather Icon">
+                        </div>
+                        <div class="description">
+                            <p id="weather-desc">Loading weather...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="weather-details">
+                        <div class="detail-item">
+                            <span class="label">Feels Like:</span>
+                            <span id="feels-like">--°C</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Humidity:</span>
+                            <span id="humidity">--%</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Wind Speed:</span>
+                            <span id="wind-speed">-- km/h</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Pressure:</span>
+                            <span id="pressure">-- hPa</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="forecast">
+                    <h3>5-Day Forecast</h3>
+                    <div id="forecast-container" class="forecast-container">
+                        <!-- Forecast items will be added here dynamically -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Loading weather data...</p>
+            </div>
+            
+            <div class="error" id="error">
+                <p>Unable to load weather data. Please try again.</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

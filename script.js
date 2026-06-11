@@ -21,7 +21,7 @@ const errorElement = document.getElementById('error');
 const weatherDisplay = document.querySelector('.weather-display');
 const cityButtons = document.querySelectorAll('.city-button');
 
-const DEFAULT_CITY = 'Addis Ababa';
+const DEFAULT_CITY = 'New York';
 
 // Initialize the app
 window.addEventListener('DOMContentLoaded', () => {
